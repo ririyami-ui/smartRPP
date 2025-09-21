@@ -1,0 +1,12 @@
+.splash-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffffff;
+}
+
+.splash-logo {
+  max-width: 200px;
+  max-height: 200px;
+}
